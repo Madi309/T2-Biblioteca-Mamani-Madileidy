@@ -1,0 +1,22 @@
+info:
+  name: 12 Validar reserva sin stock
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: http://localhost:8080/api/libros/1/reservas
+  body:
+    type: json
+    data: |-
+      {
+          "cantidad": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

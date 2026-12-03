@@ -1,0 +1,25 @@
+info:
+  name: 5 Validar ISBN duplicado
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/api/libros
+  body:
+    type: json
+    data: |
+      {
+          "titulo": "Programacion en Java 1",
+          "autor": "Madileidy Mamani",
+          "isbn": "9080137350884",
+          "stock": 15
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

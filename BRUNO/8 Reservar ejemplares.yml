@@ -1,0 +1,22 @@
+info:
+  name: 8 Reservar ejemplares
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: http://127.0.0.1:8080/api/libros/2/reservas
+  body:
+    type: json
+    data: |
+      {
+          "cantidad": 3
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

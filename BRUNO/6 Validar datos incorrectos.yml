@@ -1,0 +1,25 @@
+info:
+  name: 6 Validar datos incorrectos
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:8080/api/libros
+  body:
+    type: json
+    data: |
+      {
+          "titulo": "",
+          "autor": "",
+          "isbn": "10349",
+          "stock": -5
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
